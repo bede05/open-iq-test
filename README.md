@@ -54,7 +54,7 @@ Open IQ Test offers a small, dependency-free embeddable widget with a practice q
 
 ```html
 <iframe
-  src="https://openiqtest.org/embed/practice.html"
+  src="https://openiqtest.org/embed/practice"
   title="Free IQ-style practice question from Open IQ Test"
   width="100%"
   height="430"
@@ -69,6 +69,7 @@ Open IQ Test offers a small, dependency-free embeddable widget with a practice q
 - **Free IQ test guide** (paywall traps, score reading, red flags): <https://openiqtest.org/free-iq-test-guide>
 - **Practice questions:** <https://openiqtest.org/practice>
 - **Methodology:** <https://openiqtest.org/methodology>
+- **Press & media kit** (facts, founder story, assets, citation text): <https://openiqtest.org/press>
 - **Mission** (why this exists): <https://openiqtest.org/mission>
 
 ## License
